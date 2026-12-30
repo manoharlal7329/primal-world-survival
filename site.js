@@ -9,13 +9,11 @@
     a.href = c[key].url; a.textContent = label; a.rel = 'noopener';
     el.replaceWith(a);
   });
-  if (safe(c.windows?.url)) {
-    enable('windows', 'Download for Windows');
-    const facts = [c.windows.version && `Version ${c.windows.version}`, c.windows.size].filter(Boolean).join(', ');
-    if (facts) document.querySelector('[data-facts]').textContent = facts;
+  if (safe(c.account?.url)) enable('account', 'Create account');
+  if (safe(c.launcher?.url)) {
+    enable('launcher', 'Download launcher');
+    document.querySelector('[data-facts]').textContent = [c.launcher.version && `Version ${c.launcher.version}`, c.launcher.size].filter(Boolean).join(', ');
   }
-  if (safe(c.web?.url)) enable('web', 'Play in browser');
-
-  // Show the visitor's own device first.
-  if (phone) document.querySelector('.get').classList.add('phone-first');
+  document.querySelector('[data-server]').textContent = c.server || '';
+  if (phone) document.querySelector('.on-phone').classList.add('show');
 })();

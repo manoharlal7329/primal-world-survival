@@ -20,7 +20,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Big+Shoulders+Display:wght@800;900&display=swap">
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"VideoGame","name":"PRIMAL WORLD: SURVIVAL","description":"A dinosaur survival game about gathering, building, taming and exploring.","genre":["Survival","Adventure"],"gamePlatform":["Windows PC","Web browser"]}
+{"@context":"https://schema.org","@type":"VideoGame","name":"PRIMAL WORLD: SURVIVAL","description":"A dinosaur survival game about gathering, building, taming and exploring.","genre":["Survival","Adventure"],"gamePlatform":["Windows PC"]}
 </script>
 </head>
 <body>
@@ -31,7 +31,6 @@
   <nav aria-label="Main">
     <a href="#get">Get the game</a>
     <a href="#world">World</a>
-    <a href="#phone">Phone</a>
     <a href="#help">Help</a>
   </nav>
   <div>
@@ -44,29 +43,33 @@
 <main>
 <section class="get" id="get">
   <h2>Get the game</h2>
+  <p class="on-phone">The game runs on Windows PCs. You can create your account here now, then open this page on your PC to download.</p>
   <div class="ways">
     <div class="way">
-      <h3>Windows PC</h3>
-      <p>The full game, with every region, animal and build piece.</p>
-      <span class="btn is-off" data-get="windows">Coming soon</span>
-      <p class="facts" data-facts>The first public build is being tested.</p>
+      <h3>1. Create your account</h3>
+      <p>Pick your own username and password. You use them to sign in to the launcher.</p>
+      <span class="btn is-off" data-get="account">Coming soon</span>
+      <p class="facts">This is an early test. New accounts are approved by hand, so you may have to wait before you can sign in.</p>
+    </div>
+    <div class="way web">
+      <h3>2. Download the launcher</h3>
+      <p>SRMCommander Launcher installs the game and starts it.</p>
+      <span class="btn is-off" data-get="launcher">Coming soon</span>
+      <p class="facts" data-facts></p>
       <ul>
         <li>Windows 10 or 11, 64-bit</li>
-        <li>About 4 GB of free disk space to download and extract</li>
+        <li>About 4 GB of free disk space</li>
         <li>A dedicated graphics card is recommended</li>
       </ul>
     </div>
-    <div class="way web">
-      <h3>Android and iPhone</h3>
-      <p>A lighter version that runs in the phone's browser. Nothing to download from a store.</p>
-      <span class="btn is-off" data-get="web">Coming soon</span>
-      <ol>
-        <li>Open the game in Chrome or Safari.</li>
-        <li>Choose a name and press Play.</li>
-        <li>To keep it like an app, add it to your home screen.</li>
-      </ol>
-    </div>
   </div>
+  <h3 class="then">3. Install and play</h3>
+  <ol class="steps">
+    <li>Extract the launcher ZIP to a folder and open <b>SRMCommander.Launcher.exe</b>.</li>
+    <li>Enter this server address: <code data-server></code></li>
+    <li>Sign in with your account, open PRIMAL WORLD: SURVIVAL and press Install.</li>
+    <li>When it finishes, press Play. The game is a 1.8 GB download and can take several hours during the test.</li>
+  </ol>
 </section>
 
 <section class="world" id="world">
@@ -95,25 +98,17 @@
   </dl>
 </section>
 
-<section class="phone" id="phone">
-  <div>
-    <h2>In your pocket</h2>
-    <p>The phone version is a smaller game with simpler graphics, made for touch. Up to 12 players can meet in one world by entering the same world code.</p>
-    <p>It keeps its own worlds and progress, separate from the PC game.</p>
-  </div>
-  <img src="img/phone-wide.webp" alt="The phone version: a Triceratops at sunrise with touch controls on screen" width="1100" height="508" loading="lazy">
-</section>
-
 <section class="help" id="help">
   <h2>Help</h2>
-  <details><summary>How do I install the PC game?</summary><p>Download the file, extract it to a folder and open the game from there. Your antivirus can stay on.</p></details>
-  <details><summary>Can PC and phone players play together?</summary><p>Not yet. They are separate games with separate worlds.</p></details>
-  <details><summary>Is there an app for iPhone?</summary><p>No. iPhone players use the browser version and can add it to the home screen from Safari's Share menu.</p></details>
-  <details><summary>Can I play online with friends on PC?</summary><p>The PC game supports players on the same local network. Internet play is planned.</p></details>
+  <details><summary>I made an account but cannot sign in</summary><p>New accounts wait for approval during the test. Try again later.</p></details>
+  <details><summary>Windows says the publisher is unknown</summary><p>The launcher has no paid code-signing certificate yet, so Windows may show this warning. Only use the launcher from this page. Keep your antivirus on.</p></details>
+  <details><summary>Does it run on Android or iPhone?</summary><p>No. PRIMAL WORLD: SURVIVAL is a Windows PC game.</p></details>
+  <details><summary>Can I play online with friends?</summary><p>The game supports players on the same local network. Internet play is planned.</p></details>
+  <details><summary>The site or launcher cannot connect</summary><p>The test server is not online all the time. Try again later.</p></details>
 </section>
 </main>
 
-<footer>PRIMAL WORLD: SURVIVAL is an independent game in active development.</footer>
+<footer>PRIMAL WORLD: SURVIVAL is an independent game in active development. SRMCommander is based on <a href="https://github.com/LANCommander/LANCommander">LANCommander</a> (MIT licence).</footer>
 <script src="config.js"></script>
 <script src="site.js"></script>
 </body>
